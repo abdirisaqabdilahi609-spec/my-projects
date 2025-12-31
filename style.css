@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+h2, p {
+  margin: 60px;
+}
+
+ul {
+  position: sticky;
+  top: 0;
+  list-style-type: none;
+  margin-bottom: 30px ;
+  padding: 0;
+  overflow: hidden;
+  background-color: #040404;
+}
+
+ul li {
+  float: left;
+}
+
+.log{
+margin-left: 900px;
+}
+
+
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover:not(.active) {
+  background-color: #1409dd;
+}
+
+ul li a.active {
+  background-color: rgb(183, 9, 9);
+
+
+  
+}
+
+
+  
+
+
+table {
+  
+  width: 60%;
+}
+
+td, th {
+
+  padding: 7 px;
+}
+
+tr:nth-child(even){background-color: #f2f2f2;}
+
+tr:hover {background-color: #946666;}
+
+th {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  text-align: left;
+  background-color: #04AA6D;
+  color: white;
+}
+
+
